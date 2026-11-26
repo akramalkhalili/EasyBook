@@ -1,33 +1,23 @@
-
 /* General Style */
-
 body {
     margin: 0;
     background-color: #FFF9F0;
     color: #344D43;
     font-family: Arial, sans-serif;
 }
-
-/* Header */
-
 header {
     background-color: #344D43;
     text-align: center;
     padding: 20px;
 }
-
 header h1 {
     color: white;
     font-size: 38px;
     margin: 0 0 20px 0;
 }
-
 header h1 span {
     color: #C8A77A;
 }
-
-/* Navigation Bar */
-
 nav a {
     color: white;
     text-decoration: none;
@@ -35,21 +25,12 @@ nav a {
     padding: 10px;
     display: inline-block;
 }
-
-nav a:hover {
-    background-color: #C8A77A;
-    color: #344D43;
-    border-radius: 5px;
-}
-
+nav a:hover,
 nav .active {
     background-color: #C8A77A;
     color: #344D43;
     border-radius: 5px;
 }
-
-/* Button */
-
 .button {
     display: inline-block;
     background-color: #C8A77A;
@@ -60,25 +41,17 @@ nav .active {
     border-radius: 6px;
     font-weight: bold;
 }
-
 .button:hover {
     background-color: #B89565;
 }
-
-/* Destinations Section */
-
 .destinations {
     text-align: center;
     padding: 20px;
 }
-
 .destinations h2 {
     font-size: 32px;
     margin-bottom: 30px;
 }
-
-/* Destination Cards */
-
 .destination-card {
     display: inline-block;
     width: 28%;
@@ -91,25 +64,19 @@ nav .active {
     vertical-align: top;
     overflow: hidden;
 }
-
 .destination-card img {
     width: 100%;
     height: 180px;
     object-fit: cover;
 }
-
 .destination-card h3 {
     font-size: 22px;
     margin: 15px 10px 5px;
 }
-
 .destination-card p {
     margin: 10px;
     line-height: 1.5;
 }
-
-/* Footer */
-
 footer {
     background-color: #344D43;
     color: white;
@@ -117,18 +84,6 @@ footer {
     padding: 20px;
     margin-top: 30px;
 }
-
 footer p {
     margin: 0;
-}
-
-/* Responsive Design */
-
-.destination-card {
-    display: inline-block;
-    width: 28%;
-    min-width: 200px;
-    background-color: #E5EDE5;
-    margin: 10px;
-    padding-bottom: 15px;
 }
