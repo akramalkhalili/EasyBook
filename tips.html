@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    
+
+    <title>Easy Book | Hotel Tips</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+
+        .tips-section {
+            background-color: #E5EDE5;
+            text-align: center;
+            padding: 30px;
+            margin: 25px;
+            border-radius: 12px;
+        }
+
+        .tips-section h2 {
+            color: #344D43;
+            font-size: 34px;
+        }
+
+        .tip-box {
+            background-color: #FFF9F0;
+            padding: 20px;
+            margin: 20px;
+            border: 1px solid #C8A77A;
+            border-radius: 10px;
+        }
+
+        .tip-box h3 {
+            color: #344D43;
+        }
+
+        .tip-box p {
+            font-size: 17px;
+            line-height: 1.5;
+        }
+
+        .help-section {
+            background-color: #FFF9F0;
+            padding: 25px;
+            margin: 30px 20px;
+            border-radius: 10px;
+        }
+
+        .help-section h3 {
+            color: #344D43;
+            font-size: 24px;
+        }
+
+        .budget-link {
+            display: inline-block;
+            background-color: #C8A77A;
+            color: #344D43;
+            padding: 12px;
+            margin: 10px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .budget-link:hover {
+            background-color: #B89565;
+        }
+
+        .result-box {
+            background-color: #E5EDE5;
+            padding: 20px;
+            margin: 60px 20px;
+            border: 1px solid #C8A77A;
+            border-radius: 8px;
+}
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Easy <span>Book</span></h1>
+
+        <!-- Navigation Bar -->
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="tips.html" class="active">Hotel Tips</a>
+            <a href="success.html">Success Stories</a>
+            <a href="booking.html">Booking</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="services.html">Services</a>
+        </nav>
+    </header>
+
+    <!-- Hotel Tips Section -->
+    <section class="tips-section">
+
+        <h2>Hotel Tips</h2>
+
+        <!-- Inline CSS -->
+        <p style="font-size: 18px; line-height: 1.6;">
+            Here are some simple tips to help you
+            choose the right hotel for your trip.
+        </p>
+
+        <!-- Tip 1 -->
+        <div class="tip-box">
+
+            <h3>1. Choose the Right Location</h3>
+
+            <p>
+                Choose a hotel close to the places
+                you want to visit.
+                This can save you time and money.
+            </p>
+
+        </div>
+
+        <!-- Tip 2 -->
+        <div class="tip-box">
+
+            <h3>2. Check Hotel Prices</h3>
+
+            <p>
+                Compare hotel prices before booking.
+                Choose a hotel that fits your budget.
+            </p>
+
+        </div>
+
+        <!-- Tip 3 -->
+        <div class="tip-box">
+
+            <h3>3. Read Customer Reviews</h3>
+
+            <p>
+                Read customer reviews to learn more
+                about the hotel and its services.
+            </p>
+
+        </div>
+
+        <!-- Self-Help Tool -->
+        <div class="help-section">
+
+            <h2>Self-Help Tool</h2>
+
+            <h3>Find a Room for Your Budget</h3>
+
+            <p>
+                What is your budget per night?
+                Choose one of the options below.
+            </p>
+
+            <!-- Budget Options -->
+            <a href="#budget1" class="budget-link">
+                Under 60 JOD
+            </a>
+
+            <a href="#budget2" class="budget-link">
+                60 - 100 JOD
+            </a>
+
+            <a href="#budget3" class="budget-link">
+                Above 100 JOD
+            </a>
+
+            <!-- First Result -->
+            <div class="result-box" id="budget1">
+
+                <h3>Standard Room</h3>
+
+                <p>
+                    A standard room is a good choice
+                    for a low budget.
+                </p>
+
+                <p>Example Price: 50 JOD / night</p>
+
+                <a href="booking.html">Go to Booking</a>
+
+            </div>
+
+            <!-- Second Result -->
+            <div class="result-box" id="budget2">
+
+                <h3>Deluxe Room</h3>
+
+                <p>
+                    A deluxe room is a good choice
+                    if you want more comfort.
+                </p>
+
+                <p>Example Price: 80 JOD / night</p>
+
+                <a href="booking.html">Go to Booking</a>
+
+            </div>
+
+            <!-- Third Result -->
+            <div class="result-box" id="budget3">
+
+                <h3>Suite Room</h3>
+
+                <p>
+                    A suite is a good choice
+                    for a luxury stay.
+                </p>
+
+                <p>Example Price: 120 JOD / night</p>
+
+                <a href="booking.html">Go to Booking</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            &copy; 2026 Easy Book.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>

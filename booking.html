@@ -1,0 +1,315 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Easy Book | Booking</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        .booking-section {
+            background-color: #E5EDE5;
+            width: 70%;
+            margin: 30px auto;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .booking-section h2 {
+            text-align: center;
+            color: #344D43;
+        }
+
+        .booking-section p {
+            text-align: center;
+        }
+
+        .booking-section label {
+            font-weight: bold;
+        }
+
+        .booking-section input,
+        .booking-section select,
+        .booking-section textarea {
+            padding: 8px;
+            margin-top: 6px;
+            margin-bottom: 15px;
+        }
+
+        .booking-section .text-field {
+            width: 95%;
+        }
+
+        .booking-section .choice {
+            width: auto;
+        }
+
+        .booking-section button {
+            background-color: #C8A77A;
+            color: #344D43;
+            padding: 12px 25px;
+            border: none;
+            font-size: 16px;
+        }
+
+        .booking-section button:hover {
+            background-color: #B89565;
+        }
+
+        .summary-section {
+            background-color: #FFF9F0;
+            padding: 20px;
+            margin-top: 30px;
+            border: 1px solid #C8A77A;
+            border-radius: 10px;
+        }
+
+        .summary-section textarea {
+            background-color: white;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Easy <span>Book</span></h1>
+
+        <!-- Navigation Bar -->
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="tips.html">Hotel Tips</a>
+            <a href="stories.html">Success Stories</a>
+            <a href="booking.html" class="active">Booking</a>
+            <a href="contact.html">Contact Us</a>
+            <a href="services.html">Services</a>
+        </nav>
+        
+    </header>
+
+    <!-- Booking Section -->
+    <section class="booking-section">
+
+        <h2>Book Your Perfect Stay</h2>
+
+        <p>
+            Fill in the form below to plan your hotel stay.
+        </p>
+
+        <form>
+
+            <!-- Full Name -->
+            <label for="fullname">Full Name:</label>
+            <br>
+
+            <input type="text"
+                   id="fullname"
+                   name="fullname"
+                   class="text-field"
+                   placeholder="Enter your full name"
+                   required>
+
+            <br>
+
+            <!-- Email -->
+            <label for="email">Email Address:</label>
+            <br>
+
+            <input type="email"
+                   id="email"
+                   name="email"
+                   class="text-field"
+                   placeholder="Enter your email"
+                   required>
+
+            <br>
+
+            <!-- Phone Number -->
+            <label for="phone">Phone Number:</label>
+            <br>
+
+            <input type="tel"
+                   id="phone"
+                   name="phone"
+                   class="text-field"
+                   placeholder="Enter your phone number"
+                   required>
+
+            <br>
+
+            <!-- Destination -->
+            <label for="destination">Choose Destination:</label>
+            <br>
+
+            <select id="destination"
+                    name="destination"
+                    class="text-field"
+                    required>
+
+                <option value="">Select Destination</option>
+                <option value="Amman">Amman</option>
+                <option value="Aqaba">Aqaba</option>
+                <option value="Dead Sea">Dead Sea</option>
+
+            </select>
+
+            <br>
+
+            <!-- Room Type -->
+            <label>Room Type:</label>
+            <br>
+
+            <input type="radio"
+                   id="standard"
+                   name="room"
+                   value="Standard"
+                   class="choice"
+                   required>
+
+            <label for="standard">Standard</label>
+
+            <input type="radio"
+                   id="deluxe"
+                   name="room"
+                   value="Deluxe"
+                   class="choice">
+
+            <label for="deluxe">Deluxe</label>
+
+            <input type="radio"
+                   id="suite"
+                   name="room"
+                   value="Suite"
+                   class="choice">
+
+            <label for="suite">Suite</label>
+
+            <br><br>
+
+            <!-- Check-in Date -->
+            <label for="checkin">Check-in Date:</label>
+            <br>
+
+            <input type="date"
+                   id="checkin"
+                   name="checkin"
+                   class="text-field"
+                   required>
+
+            <br>
+
+            <!-- Check-out Date -->
+            <label for="checkout">Check-out Date:</label>
+            <br>
+
+            <input type="date"
+                   id="checkout"
+                   name="checkout"
+                   class="text-field"
+                   required>
+
+            <br>
+
+            <!-- Number of Guests -->
+            <label for="guests">Number of Guests:</label>
+            <br>
+
+            <input type="number"
+                   id="guests"
+                   name="guests"
+                   class="text-field"
+                   min="1"
+                   max="10"
+                   value="1"
+                   required>
+
+            <br>
+
+            <!-- Extra Services -->
+            <label>Extra Services:</label>
+            <br>
+
+            <input type="checkbox"
+                   id="breakfast"
+                   name="extras"
+                   value="Breakfast"
+                   class="choice">
+
+            <label for="breakfast">Breakfast</label>
+
+            <br>
+
+            <input type="checkbox"
+                   id="transport"
+                   name="extras"
+                   value="Airport Transport"
+                   class="choice">
+
+            <label for="transport">Airport Transport</label>
+
+            <br><br>
+
+            <!-- Special Requests -->
+            <label for="requests">Special Requests:</label>
+            <br>
+
+            <textarea id="requests"
+                      name="requests"
+                      class="text-field"
+                      rows="4"
+                      placeholder="Write any special requests"></textarea>
+
+            <br>
+
+            <!-- Inline CSS -->
+            <div style="text-align: center;">
+
+                <button type="submit">
+                    Submit Booking
+                </button>
+
+                <button type="reset">
+                    Clear Form
+                </button>
+
+            </div>
+
+        </form>
+
+        <!-- Booking Summary -->
+        <div class="summary-section">
+
+            <h2>Booking Summary</h2>
+
+            <p>
+                Your booking details will appear below.
+            </p>
+
+            <textarea id="summary"
+            class="text-field"
+            rows="10"
+            readonly>Coming Soon...</textarea>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            &copy; 2026 Easy Book.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+</body>
+</html>
